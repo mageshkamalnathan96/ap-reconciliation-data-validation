@@ -1,0 +1,112 @@
+[
+  {
+    "rule_id": "DQ-01",
+    "record_id": "AP-0901",
+    "note": "invoice number missing"
+  },
+  {
+    "rule_id": "DQ-01",
+    "record_id": "AP-0902",
+    "note": "amount missing"
+  },
+  {
+    "rule_id": "DQ-02",
+    "record_id": "AP-0903",
+    "note": "negative amount on a standard invoice"
+  },
+  {
+    "rule_id": "DQ-03",
+    "record_id": "AP-0904",
+    "note": "due date before invoice date"
+  },
+  {
+    "rule_id": "DQ-04",
+    "record_id": "AP-0905",
+    "note": "vendor not in master"
+  },
+  {
+    "rule_id": "DQ-07",
+    "record_id": "AP-0906",
+    "note": "currency not allowed"
+  },
+  {
+    "rule_id": "DQ-05",
+    "record_id": "AP-0907",
+    "note": "open invoice for inactive vendor"
+  },
+  {
+    "rule_id": "DQ-06",
+    "record_id": "AP-0908",
+    "note": "re-keyed copy of AP-0069"
+  },
+  {
+    "rule_id": "DQ-06",
+    "record_id": "AP-0909",
+    "note": "re-keyed copy of AP-0189"
+  },
+  {
+    "rule_id": "RC-01",
+    "record_id": "P-9001",
+    "note": "payment references an invoice that does not exist"
+  },
+  {
+    "rule_id": "RC-01",
+    "record_id": "P-9002",
+    "note": "payment without invoice reference"
+  },
+  {
+    "rule_id": "RC-02",
+    "record_id": "P-0025",
+    "note": "paid -100.00 versus invoice"
+  },
+  {
+    "rule_id": "RC-02",
+    "record_id": "P-0113",
+    "note": "paid +0.50 versus invoice"
+  },
+  {
+    "rule_id": "RC-03",
+    "record_id": "AP-0082",
+    "note": "status PAID but payment missing"
+  },
+  {
+    "rule_id": "RC-03",
+    "record_id": "AP-0072",
+    "note": "status PAID but payment missing"
+  },
+  {
+    "rule_id": "RC-04",
+    "record_id": "AP-0117",
+    "note": "paid twice"
+  },
+  {
+    "rule_id": "RC-06",
+    "record_id": "P-0031",
+    "note": "paid to a different vendor"
+  },
+  {
+    "rule_id": "RC-07",
+    "record_id": "AP-0079",
+    "note": "paid but still OPEN"
+  },
+  {
+    "rule_id": "RC-05",
+    "record_id": "AP-0185",
+    "note": "invoice not posted to GL"
+  },
+  {
+    "rule_id": "RC-05",
+    "record_id": "AP-0175",
+    "note": "GL credit differs from invoice by 250.00"
+  },
+  {
+    "rule_id": "RC-05",
+    "record_id": "P-0001",
+    "note": "payment not posted to GL"
+  },
+  {
+    "rule_id": "RC-05",
+    "record_id": "AP-8888",
+    "note": "GL entry without subledger document"
+  }
+]

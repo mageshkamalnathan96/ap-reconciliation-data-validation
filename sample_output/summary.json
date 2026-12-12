@@ -1,0 +1,61 @@
+{
+  "as_of": "2026-11-30",
+  "counts": {
+    "invoices": 211,
+    "payments": 127,
+    "gl_entries": 333,
+    "exceptions": 22,
+    "errors": 6,
+    "warnings": 16,
+    "by_rule": {
+      "DQ-01": 2,
+      "DQ-02": 1,
+      "DQ-03": 1,
+      "DQ-04": 1,
+      "DQ-05": 1,
+      "DQ-06": 2,
+      "DQ-07": 1,
+      "RC-01": 2,
+      "RC-02": 2,
+      "RC-03": 2,
+      "RC-04": 1,
+      "RC-05": 4,
+      "RC-06": 1,
+      "RC-07": 1
+    }
+  },
+  "balances": {
+    "reconciling_items": [
+      {
+        "reference": "AP-0175",
+        "gl_net": 16917.31,
+        "subledger_net": 16667.31,
+        "difference": 250.0
+      },
+      {
+        "reference": "AP-0185",
+        "gl_net": 0.0,
+        "subledger_net": 7606.67,
+        "difference": -7606.67
+      },
+      {
+        "reference": "AP-8888",
+        "gl_net": 1500.0,
+        "subledger_net": 0.0,
+        "difference": 1500.0
+      },
+      {
+        "reference": "P-0001",
+        "gl_net": 0.0,
+        "subledger_net": -9566.54,
+        "difference": 9566.54
+      }
+    ],
+    "explained_difference": 3709.87,
+    "unexplained_difference": 0.0,
+    "subledger_open_balance": 846715.69,
+    "gl_control_balance": 850425.56,
+    "difference": 3709.87,
+    "open_invoice_total_aged": 856127.66
+  }
+}

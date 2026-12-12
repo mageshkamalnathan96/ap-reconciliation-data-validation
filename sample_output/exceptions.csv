@@ -1,0 +1,23 @@
+rule_id,severity,entity,record_id,vendor_id,amount,message,description
+DQ-01,ERROR,invoice,AP-0901,V2002,640.0,'invoice_number' is empty,Required invoice field is missing
+DQ-01,ERROR,invoice,AP-0902,V2003,,'amount' is empty,Required invoice field is missing
+DQ-02,ERROR,invoice,AP-0903,V2004,-450.0,amount is -450.00,Invoice amount must be greater than zero
+DQ-03,ERROR,invoice,AP-0904,V2005,1200.0,due 2026-10-31 is before invoice date 2026-11-10,Due date is before invoice date
+DQ-04,ERROR,invoice,AP-0905,V2999,300.0,vendor V2999 not in master,Vendor does not exist in vendor master
+DQ-07,ERROR,invoice,AP-0906,V2006,980.0,currency 'EUR',Currency is not allowed
+DQ-05,WARNING,invoice,AP-0907,V2011,2150.0,vendor V2011 is INACTIVE; confirm before paying,Open invoice for an inactive vendor
+DQ-06,WARNING,invoice,AP-0908,V2009,21346.11,'si 10069' duplicates AP-0069 ('SI-10069'),Duplicate invoice (same vendor and invoice number)
+DQ-06,WARNING,invoice,AP-0909,V2006,19909.05,'inv 10189' duplicates AP-0189 ('INV-10189'),Duplicate invoice (same vendor and invoice number)
+RC-01,WARNING,payment,P-9001,V2007,5400.0,"references invoice 'AP-9999', which does not exist",Payment does not match any invoice
+RC-01,WARNING,payment,P-9002,V2009,760.0,"references invoice '', which does not exist",Payment does not match any invoice
+RC-02,WARNING,payment,P-0025,V2004,6056.26,paid 6056.26 against invoice AP-0043 for 6156.26 (difference -100.00),Payment amount differs from invoice amount
+RC-02,WARNING,payment,P-0113,V2010,14838.91,paid 14838.91 against invoice AP-0178 for 14838.41 (difference +0.50),Payment amount differs from invoice amount
+RC-03,WARNING,invoice,AP-0072,V2012,21134.52,no payment record,Invoice marked PAID but no payment found
+RC-03,WARNING,invoice,AP-0082,V2012,15482.92,no payment record,Invoice marked PAID but no payment found
+RC-04,WARNING,invoice,AP-0117,V2005,38006.24,"2 payments: P-0077, P-9003",Invoice paid more than once
+RC-05,WARNING,invoice,AP-0175,V2010,16667.31,GL credit 16917.31 ≠ invoice 16667.31,Subledger document and GL entry do not agree
+RC-05,WARNING,invoice,AP-0185,V2012,7606.67,not posted to GL,Subledger document and GL entry do not agree
+RC-05,WARNING,gl,AP-8888,,1500.0,"GL entry references 'AP-8888', which is not in the AP subledger",Subledger document and GL entry do not agree
+RC-05,WARNING,payment,P-0001,V2006,9566.54,not posted to GL,Subledger document and GL entry do not agree
+RC-06,WARNING,payment,P-0031,V2012,19405.59,paid to V2012 but invoice AP-0051 is from V2009,Payment vendor differs from invoice vendor
+RC-07,WARNING,invoice,AP-0079,V2006,23635.79,payment P-0049 exists; status not updated to PAID,Invoice still OPEN although a payment exists

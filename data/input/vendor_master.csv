@@ -1,0 +1,13 @@
+vendor_id,vendor_name,status,payment_terms_days
+V2001,Northern Steel Supply Inc.,ACTIVE,30
+V2002,Lakeshore Office Products Ltd.,ACTIVE,30
+V2003,Great Lakes IT Services Corp.,ACTIVE,45
+V2004,Prairie Packaging Co.,ACTIVE,30
+V2005,Atlantic Logistics Group,ACTIVE,15
+V2006,Rideau Cleaning Services,ACTIVE,30
+V2007,Maple Leaf Fuel Distributors,ACTIVE,15
+V2008,Bay Street Legal LLP,ACTIVE,60
+V2009,Credit Valley Electrical,ACTIVE,30
+V2010,Humber Industrial Tools,ACTIVE,45
+V2011,Old Mill Catering (closed),INACTIVE,30
+V2012,Peel Region Security Ltd.,ACTIVE,30
