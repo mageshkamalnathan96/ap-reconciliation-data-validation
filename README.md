@@ -1,6 +1,6 @@
 # AP Reconciliation & Data Validation Toolkit
 
-![CI](https://github.com/YOUR-GITHUB-USERNAME/ap-reconciliation-data-validation/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/mageshkamalnathan96/ap-reconciliation-data-validation/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python-3.12-blue) ![pandas](https://img.shields.io/badge/pandas-2.x-150458)
 ![pytest](https://img.shields.io/badge/tests-pytest-0A9EDC) ![Jenkins](https://img.shields.io/badge/CI-Jenkins-D24939)
 
